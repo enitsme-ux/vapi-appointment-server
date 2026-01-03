@@ -1,0 +1,16 @@
+{
+  "name": "vapi-appointment-server",
+  "version": "1.0.0",
+  "description": "Backend server for Vapi appointment scheduling functions",
+  "main": "vapi-server.js",
+  "scripts": {
+    "start": "node vapi-server.js",
+    "dev": "nodemon vapi-server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
